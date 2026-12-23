@@ -59,8 +59,12 @@
         "name": "Birthdayy",
         "type": "Product",
         "description": "A Discord bot and web app for tracking birthdays across servers, used by thousands of communities. Built the full product from bot to landing page.",
-        "image": "/images/projects/birthdayy-banner.png",
-        "tech": ["TypeScript", "Next.js", "Discord API"],
+        "image": "/images/projects/birthdayy.webp",
+        "tech": [
+          "TypeScript",
+          "Next.js",
+          "Discord API"
+        ],
         "url": "https://birthdayy.xyz"
       },
       {
@@ -68,31 +72,49 @@
         "name": "VBC Rämi Website",
         "type": "Website / CMS",
         "description": "Designed and built the website for my volleyball club VBC Rämi. I also integrated Sanity CMS so the club can update the content without needing a developer.",
-        "image": "/images/projects/vbc-raemi.png",
-        "tech": ["Next.js", "TypeScript", "Tailwind", "Sanity"],
+        "image": "/images/projects/vbc-raemi.webp",
+        "tech": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Sanity"
+        ],
         "url": "https://vbcraemi.ch"
       },
       {
-        "id": "volleyball-scoreboard",
-        "name": "Volleyball Scoreboard",
+        "id": "delay-replay",
+        "name": "Delay Replay",
         "type": "Web App",
-        "description": "A match-day scoreboard you can run from your phone: tap/swipe to update points, track sets and timeouts, and share a short live link so spectators can follow along in real time.",
-        "image": "/images/projects/volleyball-scoreboard.png",
-        "tech": ["TypeScript", "React"],
-        "url": "https://github.com/schunkdev/volleyball-scoreboard"
+        "description": "A free volleyball technique-review tool that plays your camera feed back with a 1–60 second delay. Pair an iPhone to an iPad or Mac over the local network: no account, no install, and the video never leaves your devices.",
+        "image": "/images/projects/delay-replay.webp",
+        "tech": [
+          "TypeScript",
+          "WebRTC",
+          "PWA"
+        ],
+        "url": "https://replay.schunk.dev"
       },
       {
-        "id": "icon-apps",
-        "name": "ICON apps",
-        "type": "Internal Tooling",
-        "description": "Data cleanup and visualisation tools for different data analysis use cases for the icon outdoor company, saving hours of work every week and increasing workflow efficiency by 160%.",
-        "image": null,
-        "tech": ["Data tooling", "Automation", "Visualisation"],
-        "url": "https://icon.schunk.dev"
+        "id": "first-glance",
+        "name": "First Glance",
+        "type": "Web App",
+        "description": "A pre-lecture prep tool for HSLU students: link your calendar and get a short video and written brief for each lecture topic, linked right from the calendar entry, so you arrive knowing the key ideas.",
+        "image": "/images/projects/first-glance-app.webp",
+        "tech": [
+          "TypeScript",
+          "Next.js",
+          "AI"
+        ],
+        "url": "https://first-glance.schunk.dev"
       }
     ],
     "skills": {
-      "languages": ["TypeScript", "Java", "Python", "PHP"],
+      "languages": [
+        "TypeScript",
+        "Java",
+        "Python",
+        "PHP"
+      ],
       "frontend": [
         "Next.js",
         "React",
@@ -100,7 +122,13 @@
         "Tailwind CSS",
         "Framer Motion"
       ],
-      "backend": ["Node.js", "REST APIs", "PostgreSQL", "Redis", "Spring Boot"],
+      "backend": [
+        "Node.js",
+        "REST APIs",
+        "PostgreSQL",
+        "Redis",
+        "Spring Boot"
+      ],
       "tools": [
         "Git",
         "Docker",
@@ -135,7 +163,7 @@
     ]
   },
   "metadata": {
-    "last_updated": "2026-04-24T14:00:00Z",
+    "last_updated": "2026-12-23T00:00:00Z",
     "version": "1.0.0"
   }
 }
